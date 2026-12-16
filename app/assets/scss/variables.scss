@@ -1,0 +1,29 @@
+@use "sass:map";
+
+$gen: (
+  accent: #ffb829,
+  on-accent: #221700,
+  live: #d3264a,
+);
+
+$light-theme: (
+  bg: #f6f5fa,
+  surface: #fff,
+  line: #dedbe8,
+  fg: #1a1730,
+  muted: #625e7a,
+  accent: #ffb829,
+  on-accent: #221700,
+  live: #d3264a,
+);
+
+$dark-theme: (
+  bg: #110f1d,
+  surface: #1b182c,
+  line: #2e2a45,
+  fg: #efedf8,
+  muted: #a19dbb,
+  accent: #ffb829,
+  on-accent: #221700,
+  live: #ff5272,
+);
